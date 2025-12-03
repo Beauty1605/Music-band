@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Band</title>
+    <style>
+        body { font-family: Poppins, sans-serif; margin: 0; background: #111; color: white; }
+        header { background: #e91e63; padding: 20px; text-align: center; font-size: 28px; }
+        section { padding: 30px; }
+
+        h2 { color: #e91e63; }
+
+        .player, .tour, .store, .gallery {
+            background: #1c1c1c; padding: 20px; margin: 20px 0; border-radius: 8px;
+        }
+
+        .tour-item, .product { background:#222; padding:12px; border-radius:6px; margin:10px 0; }
+
+        .gallery img { width: 30%; border-radius:10px; margin: 10px; }
+
+        button {
+            padding: 8px 15px;
+            background: #e91e63;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>🎸 ThunderBeats – Official Band Website</header>
+
+<section>
+    <!-- Music Player -->
+    <div class="player">
+        <h2>🎵 Listen to Our Latest Track</h2>
+        <audio controls>
+            <source src="song.mp3" type="audio/mp3">
+        </audio>
+        <p>(Add your .mp3 file in same folder)</p>
+    </div>
+
+    <!-- Tour Dates -->
+    <div class="tour">
+        <h2>📍 Upcoming Tour Dates</h2>
+        
+        <div class="tour-item">Mumbai – 25 Dec 2025</div>
+        <div class="tour-item">Delhi – 5 Jan 2026</div>
+        <div class="tour-item">Pune – 12 Jan 2026</div>
+    </div>
+
+    <!-- Store -->
+    <div class="store">
+        <h2>🛒 Merchandise Store</h2>
+        
+        <div class="product">
+            <p>Band T-Shirt – ₹599</p>
+            <button>Buy Now</button>
+        </div>
+        
+        <div class="product">
+            <p>Poster Pack – ₹299</p>
+            <button>Buy Now</button>
+        </div>
+        
+        <div class="product">
+            <p>Cap – ₹399</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Photo Gallery -->
+    <div class="gallery">
+        <h2>📸 Band Photo Gallery</h2>
+        <img src="https://images.pexels.com/photos/167636/pexels-photo-167636.jpeg?cs=srgb&dl=pexels-thibault-trillet-44912-167636.jpg&fm=jpg" alt="">
+        <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmFuZHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+        <img src="https://i.scdn.co/image/ab67616d00001e02729f1d402e92c79defd84878" alt="">
+    </div>
+
+</section>
+
+</body>
+</html>
